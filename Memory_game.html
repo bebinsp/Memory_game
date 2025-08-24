@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Memory Game</title>
+  <link rel="stylesheet" href="memory.css" />
+</head>
+<body>
+  <h1 style="font-family: Georgia; font-size: 48px;" >Memory Game</h1>
+
+  <div>
+    <label for="username">Enter Your Name: </label>
+    <input type="text" id="username" placeholder="Your Name">
+    <button id="start-btn">Start Game</button>
+  </div>
+
+  <div id="info">
+    <p><strong>Score:</strong> <span id="score">0</span></p>
+    <p><strong>Time:</strong> <span id="timer">0</span> seconds</p>
+    <p><strong>High Score:</strong> <span id="highscore">0</span></p>
+  </div>
+
+  <div class="game-board" id="game-board"></div>
+  <p id="status"></p>
+  <button id="next-level" style="display:none;">Next Level</button>
+
+  <script src="memory.js"></script>
+</body>
+</html>
